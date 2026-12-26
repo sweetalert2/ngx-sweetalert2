@@ -38,9 +38,6 @@ jobs:
       - name: Show package.json
         run: cat dist/ngx-sweetalert2/package.json
 
-      - name: Build library package for publishing
-        run: bun run build:lib --configuration production
-
       - name: Upload the package for the release job
         if: github.event_name == 'push'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
