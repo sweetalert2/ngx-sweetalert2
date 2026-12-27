@@ -1,6 +1,17 @@
 {
   "name": "@sweetalert2/ngx-sweetalert2",
   "version": "0.0.0-development",
+  "description": "Official SweetAlert2 integration for Angular",
+  "keywords": [
+    "angular",
+    "sweetalert",
+    "sweetalert2",
+    "alert",
+    "modal",
+    "popup",
+    "toast"
+  ],
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/sweetalert2/ngx-sweetalert2.git"
