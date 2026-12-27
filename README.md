@@ -141,6 +141,20 @@ export class AppModule {}
 
 That's it! By default, SweetAlert2 will be lazy-loaded, only when needed, from your local dependency of `sweetalert2`, using the `import()` syntax under the hood.
 
+## Popups behind Angular Material dialogs
+
+Since version 21, Angular Material opens its dialogs in the browser's [top layer](https://developer.mozilla.org/en-US/docs/Glossary/Top_layer), which is always above the rest of the page, whatever the `z-index`. To show a popup above such a dialog, use `topLayer: true`:
+
+```html
+<button [swal]="{ title: 'Saved!', topLayer: true }">Save</button>
+
+<swal title="Saved!" [swalOptions]="{ topLayer: true }"></swal>
+```
+
+```typescript
+Swal.fire({ title: 'Saved!', topLayer: true });
+```
+
 ## :link: API
 
 ### `SwalDirective`
