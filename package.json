@@ -17,8 +17,7 @@
     "test:lib": "ng test ngx-sweetalert2",
     "test:demo": "ng test ngx-sweetalert2-demo",
     "format": "oxfmt",
-    "lint": "oxlint",
-    "semantic-release": "semantic-release"
+    "lint": "oxlint"
   },
   "private": true,
   "dependencies": {
@@ -44,7 +43,6 @@
     "npm-run-all2": "^9.0.0",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.51.0",
-    "semantic-release": "^25.0.0",
     "typescript": "~6.0.2",
     "vitest": "^5.0.0"
   }
