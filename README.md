@@ -132,11 +132,7 @@ import { SweetAlert2Module } from '@sweetalert2/ngx-sweetalert2';
   imports: [SweetAlert2Module],
 
   //=> In submodules only, overriding options from your root module:
-  imports: [
-    SweetAlert2Module.forChild({
-      /* options */
-    }),
-  ],
+  imports: [SweetAlert2Module.forChild({/* options */})],
 })
 export class AppModule {}
 ```
