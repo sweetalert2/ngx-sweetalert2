@@ -22,18 +22,11 @@
           }
         },
         "test": {
-          "builder": "@angular/build:karma",
+          "builder": "@angular/build:unit-test",
           "options": {
-            "main": "projects/ngx-sweetalert2/src/test.ts",
+            "buildTarget": "ngx-sweetalert2:build",
             "tsConfig": "projects/ngx-sweetalert2/tsconfig.spec.json",
-            "karmaConfig": "projects/ngx-sweetalert2/karma.conf.js"
-          },
-          "configurations": {
-            "ci": {
-              "watch": false,
-              "progress": false,
-              "browsers": "ChromeHeadlessCI"
-            }
+            "polyfills": ["zone.js"]
           }
         }
       }
@@ -107,22 +100,11 @@
           }
         },
         "test": {
-          "builder": "@angular/build:karma",
+          "builder": "@angular/build:unit-test",
           "options": {
-            "main": "projects/ngx-sweetalert2-demo/src/test.ts",
-            "polyfills": ["projects/ngx-sweetalert2-demo/src/polyfills.ts"],
+            "buildTarget": "ngx-sweetalert2-demo:build",
             "tsConfig": "projects/ngx-sweetalert2-demo/tsconfig.spec.json",
-            "karmaConfig": "projects/ngx-sweetalert2-demo/karma.conf.js",
-            "assets": ["projects/ngx-sweetalert2-demo/src/favicon.ico", "projects/ngx-sweetalert2-demo/src/assets"],
-            "styles": ["projects/ngx-sweetalert2-demo/src/styles.css"],
-            "scripts": []
-          },
-          "configurations": {
-            "ci": {
-              "watch": false,
-              "progress": false,
-              "browsers": "ChromeHeadlessCI"
-            }
+            "polyfills": ["zone.js"]
           }
         }
       }

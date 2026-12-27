@@ -1,5 +1,5 @@
 import { SimpleChange } from '@angular/core';
-import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
+import { ComponentFixture, TestBed } from '@angular/core/testing';
 import OriginalSwal from 'sweetalert2';
 import { dismissOnDestroyToken, fireOnInitToken, swalProviderToken } from './di';
 import { SwalComponent } from './swal.component';
@@ -12,8 +12,8 @@ describe('SwalComponent', () => {
   const testTitle = 'Test title';
   const testText = 'Test text';
 
-  beforeEach(waitForAsync(() => {
-    swal = jasmine.createSpyObj<typeof OriginalSwal>(['fire']);
+  beforeEach(async () => {
+    swal = { fire: vi.fn() } as unknown as typeof OriginalSwal;
 
     TestBed.configureTestingModule({
       providers: [
@@ -25,8 +25,8 @@ describe('SwalComponent', () => {
       imports: [SwalComponent],
     });
 
-    TestBed.compileComponents();
-  }));
+    await TestBed.compileComponents();
+  });
 
   beforeEach(() => {
     fixture = TestBed.createComponent(SwalComponent);
