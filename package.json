@@ -14,8 +14,8 @@
     "build:demo": "ng build ngx-sweetalert2-demo",
     "build:copy-files": "cp README.md dist/ngx-sweetalert2 && cp LICENSE.txt dist/ngx-sweetalert2",
     "test": "run-p test:*",
-    "test:lib": "ng test ngx-sweetalert2 --include=projects/ngx-sweetalert2/src/lib/swal.component.spec.ts",
-    "test:demo": "ng test ngx-sweetalert2-demo --include=projects/ngx-sweetalert2-demo/src/app/app.component.spec.ts",
+    "test:lib": "ng test ngx-sweetalert2",
+    "test:demo": "ng test ngx-sweetalert2-demo",
     "format": "oxfmt",
     "lint": "oxlint",
     "semantic-release": "semantic-release"
@@ -28,7 +28,6 @@
     "@angular/core": "~22.3.4",
     "@angular/forms": "~22.3.4",
     "@angular/platform-browser": "~22.3.4",
-    "@angular/platform-browser-dynamic": "~22.3.4",
     "@angular/router": "~22.3.4",
     "rxjs": "~7.8.2",
     "sweetalert2": "^11.22.4",
@@ -39,19 +38,14 @@
     "@angular/build": "^22.2.1",
     "@angular/cli": "~22.3.2",
     "@angular/compiler-cli": "~22.3.4",
-    "@types/jasmine": "^6.0.0",
     "@types/node": "^26.0.0",
-    "jasmine-core": "^6.0.0",
-    "karma": "^6.4.1",
-    "karma-chrome-launcher": "^3.0.0",
-    "karma-coverage-istanbul-reporter": "~3.0.3",
-    "karma-jasmine": "^5.1.0",
-    "karma-jasmine-html-reporter": "^2.0.0",
+    "happy-dom": "^21.0.4",
     "ng-packagr": "^22.0.0",
     "npm-run-all2": "^9.0.0",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.51.0",
     "semantic-release": "^25.0.0",
-    "typescript": "~6.0.2"
+    "typescript": "~6.0.2",
+    "vitest": "^5.0.0"
   }
 }

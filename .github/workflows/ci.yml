@@ -30,10 +30,10 @@ jobs:
         run: bun run build:copy-files
 
       - name: Run library tests
-        run: bun run test:lib --configuration=ci
+        run: bun run test:lib
 
       - name: Run demo app tests
-        run: bun run test:demo --configuration=ci
+        run: bun run test:demo
 
       - name: Show package.json
         run: cat dist/ngx-sweetalert2/package.json
